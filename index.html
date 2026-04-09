@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>위니브 — ICT 교육 플랫폼</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="logo">weniv<span>.</span></a>
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#services">서비스</a></li>
+          <li><a href="#courses">강좌</a></li>
+          <li><a href="#features">회사소개</a></li>
+          <li><a href="#contact">문의</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#" class="btn-ghost">로그인</a>
+          <a href="#" class="btn-primary">무료로 시작하기</a>
+        </div>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">🎓 대한민국 No.1 ICT 교육 플랫폼</div>
+        <h1 class="hero-title">
+          실무 중심으로<br>배우는 <span>IT 교육</span>
+        </h1>
+        <p class="hero-desc">
+          위니브와 함께라면 누구나 IT 전문가가 될 수 있습니다.<br>
+          현직 전문가가 직접 설계한 실무 중심 커리큘럼으로 시작하세요.
+        </p>
+        <div class="hero-btns">
+          <a href="#courses" class="btn-primary lg">강좌 둘러보기</a>
+          <a href="#contact" class="btn-outline lg">기업 교육 문의</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>12,000+</strong>
+            <span>누적 수강생</span>
+          </div>
+          <div class="trust-div"></div>
+          <div class="trust-item">
+            <strong>4.9★</strong>
+            <span>평균 만족도</span>
+          </div>
+          <div class="trust-div"></div>
+          <div class="trust-item">
+            <strong>94%</strong>
+            <span>과정 수료율</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Main progress card -->
+        <div class="visual-card main-card">
+          <div class="vc-top">
+            <div class="vc-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="vc-course">Python 기초부터 실전까지</p>
+              <p class="vc-sub">수강 중 · 68% 완료</p>
+            </div>
+          </div>
+          <div class="vc-progress-wrap">
+            <div class="vc-progress"><div class="vc-bar" style="width:68%"></div></div>
+            <span>68%</span>
+          </div>
+          <div class="vc-stats">
+            <div class="vc-stat"><strong>14</strong><span>진행 강의</span></div>
+            <div class="vc-stat"><strong>8h</strong><span>학습 시간</span></div>
+            <div class="vc-stat"><strong>3</strong><span>완료 과제</span></div>
+          </div>
+        </div>
+        <!-- Floating: new enrollment -->
+        <div class="visual-card float-card float-top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8" r="4" stroke="#22C55E" stroke-width="2"/>
+            <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <p class="fc-num">+24명</p>
+            <p class="fc-sub">오늘 신규 수강 등록</p>
+          </div>
+        </div>
+        <!-- Floating: certificate -->
+        <div class="visual-card float-card float-bottom">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M9 12L11 14L15 10M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <p class="fc-num">수료 인증서</p>
+            <p class="fc-sub">발급 완료</p>
+          </div>
+        </div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-inner">
+      <div class="section-head center">
+        <span class="section-label">Services</span>
+        <h2 class="section-title">위니브가 제공하는 핵심 서비스</h2>
+        <p class="section-desc">개인 학습부터 기업 교육까지, 체계적인 ICT 교육 솔루션을 경험하세요.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="sc-icon blue">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 21H16M12 17V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>온라인 강좌</h3>
+          <p>언제 어디서나 자유롭게 학습할 수 있는 150개 이상의 온라인 강좌를 제공합니다.</p>
+          <ul class="sc-list">
+            <li>자기 주도 학습</li>
+            <li>실습 프로젝트 포함</li>
+            <li>수료 인증서 발급</li>
+          </ul>
+          <a href="#" class="sc-link">자세히 보기 →</a>
+        </div>
+
+        <div class="service-card featured">
+          <span class="sc-badge">인기</span>
+          <div class="sc-icon white">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path d="M3 21H21M3 7H21M3 14H21M7 3V7M12 3V7M17 3V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>기업 맞춤 교육</h3>
+          <p>기업의 요구사항에 맞춘 커스텀 ICT 교육 프로그램을 설계하고 운영합니다.</p>
+          <ul class="sc-list">
+            <li>맞춤형 커리큘럼 설계</li>
+            <li>전담 교육 매니저 배치</li>
+            <li>성과 측정 및 리포트</li>
+          </ul>
+          <a href="#" class="sc-link">자세히 보기 →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="sc-icon purple">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>부트캠프</h3>
+          <p>집중 교육과 취업 연계까지 한 번에. 단기간에 실력을 키우는 풀타임 과정입니다.</p>
+          <ul class="sc-list">
+            <li>8~12주 집중 과정</li>
+            <li>멘토 1:1 코칭</li>
+            <li>취업 연계 지원</li>
+          </ul>
+          <a href="#" class="sc-link">자세히 보기 →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES / WHY WENIV -->
+  <section class="features" id="features">
+    <div class="section-inner features-inner">
+
+      <div class="features-text">
+        <span class="section-label">Why Weniv</span>
+        <h2 class="section-title">위니브가<br>다른 이유</h2>
+        <p class="section-desc">단순한 강의 플랫폼을 넘어, 실제 취업과 성장으로 이어지는 교육을 제공합니다.</p>
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="fi-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M9 12L11 14L15 10M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4>실무 중심 커리큘럼</h4>
+              <p>현직 개발자와 데이터 전문가가 직접 설계한 실전 프로젝트 중심의 교육 과정</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4>현직 전문가 강사진</h4>
+              <p>네이버, 카카오, 삼성 등 국내 주요 IT 기업 출신 전문가들이 직접 강의</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M20 7H4C2.9 7 2 7.9 2 9V19C2 20.1 2.9 21 4 21H20C21.1 21 22 20.1 22 19V9C22 7.9 21.1 7 20 7Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 3H8L6 7H18L16 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4>취업 연계 지원</h4>
+              <p>수료 후 파트너 기업 연계, 이력서 첨삭, 면접 코칭까지 취업 전 과정 지원</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="fi-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h4>평생 수강 혜택</h4>
+              <p>한 번 등록하면 평생 수강 가능. 업데이트되는 콘텐츠도 추가 비용 없이 제공</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features-visual">
+        <div class="fv-card">
+          <span class="fv-tag">이번 주 신규</span>
+          <h4>FastAPI로 배우는<br>백엔드 개발</h4>
+          <p>Python 기반의 고성능 웹 API를 처음부터 배웁니다.</p>
+          <div class="fv-instructor">
+            <div class="fv-avatar"></div>
+            <div>
+              <p class="fv-name">김위니 강사</p>
+              <p class="fv-role">前 네이버 백엔드 개발자</p>
+            </div>
+          </div>
+          <div class="fv-stats-row">
+            <span>⭐ 4.9</span>
+            <span>· 32시간</span>
+            <span>· 중급</span>
+          </div>
+          <div class="fv-progress-bar"><div class="fv-bar"></div></div>
+        </div>
+        <div class="fv-numbers">
+          <div class="fv-num-card">
+            <strong>150+</strong>
+            <span>개설 강좌 수</span>
+          </div>
+          <div class="fv-num-card">
+            <strong>80+</strong>
+            <span>파트너 기업</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses" id="courses">
+    <div class="section-inner">
+      <div class="section-header-row">
+        <div>
+          <span class="section-label">Courses</span>
+          <h2 class="section-title">인기 강좌</h2>
+        </div>
+        <a href="#" class="btn-outline">전체 강좌 보기</a>
+      </div>
+      <div class="courses-grid">
+
+        <article class="course-card">
+          <div class="cc-thumb python">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C9.24 2 7 4.24 7 7V9H12V10H5C3.34 10 2 11.34 2 13V17C2 18.66 3.34 20 5 20H7V18C7 16.34 8.34 15 10 15H14C15.66 15 17 13.66 17 12V7C17 4.24 14.76 2 12 2ZM9.5 8C8.67 8 8 7.33 8 6.5C8 5.67 8.67 5 9.5 5C10.33 5 11 5.67 11 6.5C11 7.33 10.33 8 9.5 8Z" fill="rgba(255,255,255,0.75)"/>
+              <path d="M19 4H17V6C17 7.66 15.66 9 14 9H10C8.34 9 7 10.34 7 12V17C7 19.76 9.24 22 12 22C14.76 22 17 19.76 17 17V15H12V14H19C20.66 14 22 12.66 22 11V7C22 5.34 20.66 4 19 4ZM14.5 19C13.67 19 13 18.33 13 17.5C13 16.67 13.67 16 14.5 16C15.33 16 16 16.67 16 17.5C16 18.33 15.33 19 14.5 19Z" fill="white"/>
+            </svg>
+          </div>
+          <div class="cc-body">
+            <div class="cc-tags">
+              <span class="tag tag-python">Python</span>
+              <span class="tag">입문</span>
+            </div>
+            <h3>Python 기초부터 실전까지</h3>
+            <p>변수, 함수, 클래스부터 실제 프로젝트 구현까지 파이썬의 모든 것을 다룹니다.</p>
+            <div class="cc-footer">
+              <div class="cc-instructor">
+                <div class="cc-avatar a1"></div>
+                <span>박파이썬 강사</span>
+              </div>
+              <div class="cc-meta"><span>⭐ 4.9</span><span>· 20h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="cc-thumb web">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2"/>
+              <path d="M2 12H22M12 2C9.5 5 8 8.5 8 12C8 15.5 9.5 19 12 22M12 2C14.5 5 16 8.5 16 12C16 15.5 14.5 19 12 22" stroke="white" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="cc-body">
+            <div class="cc-tags">
+              <span class="tag tag-web">Web</span>
+              <span class="tag">중급</span>
+            </div>
+            <h3>웹 개발 완성 과정</h3>
+            <p>HTML/CSS/JS부터 React까지, 풀스택 웹 개발자로 성장하는 완성형 과정입니다.</p>
+            <div class="cc-footer">
+              <div class="cc-instructor">
+                <div class="cc-avatar a2"></div>
+                <span>이웹개발 강사</span>
+              </div>
+              <div class="cc-meta"><span>⭐ 4.8</span><span>· 40h</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <div class="cc-thumb data">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+              <path d="M3 3H21V21H3V3Z" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+              <rect x="6" y="8" width="3" height="9" fill="white"/>
+              <rect x="10.5" y="11" width="3" height="6" fill="white" opacity="0.8"/>
+              <rect x="15" y="6" width="3" height="11" fill="white" opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="cc-body">
+            <div class="cc-tags">
+              <span class="tag tag-data">Data</span>
+              <span class="tag">초급</span>
+            </div>
+            <h3>데이터 분석 with SQL</h3>
+            <p>SQL 기초부터 실무 데이터 분석까지, 비개발자도 쉽게 배우는 데이터 강좌입니다.</p>
+            <div class="cc-footer">
+              <div class="cc-instructor">
+                <div class="cc-avatar a3"></div>
+                <span>최데이터 강사</span>
+              </div>
+              <div class="cc-meta"><span>⭐ 4.9</span><span>· 24h</span></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="partners">
+    <div class="section-inner">
+      <p class="partners-label">함께하는 기업들</p>
+      <div class="partners-row">
+        <span class="partner-logo">NAVER</span>
+        <span class="partner-logo">KAKAO</span>
+        <span class="partner-logo">Samsung</span>
+        <span class="partner-logo">SK</span>
+        <span class="partner-logo">LG CNS</span>
+        <span class="partner-logo">Hyundai</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-section">
+    <div class="section-inner cta-inner">
+      <div class="cta-text">
+        <h2>지금 바로 시작하세요</h2>
+        <p>첫 강좌 무료 체험 · 30일 환불 보장 · 연 12만 원부터</p>
+      </div>
+      <div class="cta-btns">
+        <a href="#" class="btn-white">무료로 시작하기</a>
+        <a href="#contact" class="btn-outline-white">기업 교육 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="logo">weniv<span>.</span></a>
+        <p>대한민국 ICT 교육의 새로운 기준,<br>위니브가 함께합니다.</p>
+        <div class="footer-social">
+          <a href="#">LinkedIn</a>
+          <a href="#">YouTube</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="fl-col">
+          <h4>서비스</h4>
+          <a href="#">온라인 강좌</a>
+          <a href="#">기업 교육</a>
+          <a href="#">부트캠프</a>
+          <a href="#">수료 인증서</a>
+        </div>
+        <div class="fl-col">
+          <h4>회사</h4>
+          <a href="#">회사 소개</a>
+          <a href="#">강사 소개</a>
+          <a href="#">채용</a>
+          <a href="#">블로그</a>
+        </div>
+        <div class="fl-col">
+          <h4>지원</h4>
+          <a href="#">고객센터</a>
+          <a href="#">이용약관</a>
+          <a href="#">개인정보처리방침</a>
+          <a href="#">제휴 문의</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 위니브 Inc. All rights reserved.</p>
+      <p>사업자등록번호 000-00-00000 | 대표 위니브 | 서울특별시</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
